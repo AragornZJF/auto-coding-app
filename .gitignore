@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.lockb
+bun.lock
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
